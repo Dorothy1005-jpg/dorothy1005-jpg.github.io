@@ -4,8 +4,8 @@ title = "Projects"
 [[items]]
 title = "Qishi · 栖时"
 date = "2026"
-subtitle = "A personal study room in the browser"
-content = "Qishi pairs a Pomodoro timer with a task list and personal playlists. Each task can have its own schedule, and the calendar shows daily focus time alongside completed tasks. [Try Qishi →](https://qishi-study-desk-8246.tautpier16.chatgpt.site/) · [Source code](https://github.com/Dorothy1005-jpg/Qishi-Study-Room)"
+subtitle = "A personal study room in English and Chinese"
+content = "Qishi lets students switch languages without interrupting a focus session or pausing their music. Each task has its own timer, and a monthly calendar tracks study time and completed tasks. [Try Qishi →](https://qishi-study-desk-8246.tautpier16.chatgpt.site/?lang=en) · [Source code](https://github.com/Dorothy1005-jpg/Qishi-Study-Room)"
 tags = [ "JavaScript", "Cloudflare Workers", "R2" ]
 
 [[items]]
