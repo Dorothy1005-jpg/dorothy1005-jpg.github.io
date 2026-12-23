@@ -2,7 +2,7 @@ type = "about"
 title = "About"
 
 [profile]
-research_interests = [ "Session-based recommendation", "Knowledge discovery in databases", "Algorithms" ]
+research_interests = [ "Machine Learning", "Large Language Models", "Graph Algorithms" ]
 
 [[sections]]
 id = "bio"
