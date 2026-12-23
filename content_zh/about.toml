@@ -1,0 +1,12 @@
+type = "about"
+title = "关于我"
+
+[profile]
+research_interests = [ "基于会话的推荐系统", "数据库中的知识发现", "算法" ]
+
+[[sections]]
+id = "bio"
+type = "markdown"
+title = "关于我"
+source = "bio.md"
+

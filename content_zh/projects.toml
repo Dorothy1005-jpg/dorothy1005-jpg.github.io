@@ -1,0 +1,10 @@
+type = "card"
+title = "项目"
+
+[[items]]
+title = "Lexora Pixel Edition"
+date = "v3.0"
+subtitle = "适用于 Apple 芯片 Mac 的离线英文校对工具"
+content = "Lexora 在 Mac 本地校对英文，无需把原文上传到服务器。修改文字时，你还能在六个像素世界中推进冒险。[查看源码与使用说明 →](https://github.com/Dorothy1005-jpg/Lexora-Pixel-Edition/blob/main/README.zh-CN.md)"
+tags = [ "C++17", "Qt 6.8", "BERT Tiny" ]
+

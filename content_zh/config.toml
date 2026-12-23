@@ -1,0 +1,63 @@
+[site]
+title = "Xinyu Li"
+description = "Xinyu Li，香港科技大学数据科学与技术本科生，研究基于会话的推荐系统，担任 Python 课程助教，开发离线英文校对工具 Lexora。"
+favicon = "/mark.svg"
+last_updated = "2026 年 12 月"
+
+[author]
+name = "Xinyu Li"
+title = "数据科学与技术 · 本科生"
+institution = "香港科技大学"
+avatar = "/mark.svg"
+
+[social]
+linkedin = "https://www.linkedin.com/in/xinyu-li-hkust/"
+github = "https://github.com/Dorothy1005-jpg"
+
+[features]
+enable_likes = false
+enable_one_page_mode = true
+
+[i18n]
+enabled = true
+locales = [ "en", "zh" ]
+default_locale = "en"
+mode = "auto"
+fixed_locale = "en"
+persist = true
+switcher = true
+
+[i18n.labels]
+en = "English"
+zh = "中文"
+
+[[navigation]]
+title = "关于我"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "科研与教学"
+type = "page"
+target = "experience"
+href = "/experience"
+
+[[navigation]]
+title = "项目"
+type = "page"
+target = "projects"
+href = "/projects"
+
+[[navigation]]
+title = "荣誉"
+type = "page"
+target = "honors"
+href = "/honors"
+
+[[navigation]]
+title = "校园生活"
+type = "page"
+target = "campus"
+href = "/campus"
+

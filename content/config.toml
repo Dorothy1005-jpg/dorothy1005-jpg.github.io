@@ -1,0 +1,63 @@
+[site]
+title = "Xinyu Li"
+description = "Xinyu Li, Data Science and Technology undergraduate at HKUST. Session-based recommendation, Python teaching and Lexora Pixel Edition."
+favicon = "/mark.svg"
+last_updated = "December 2026"
+
+[author]
+name = "Xinyu Li"
+title = "Data Science and Technology"
+institution = "The Hong Kong University of Science and Technology"
+avatar = "/mark.svg"
+
+[social]
+linkedin = "https://www.linkedin.com/in/xinyu-li-hkust/"
+github = "https://github.com/Dorothy1005-jpg"
+
+[features]
+enable_likes = false
+enable_one_page_mode = true
+
+[i18n]
+enabled = true
+locales = [ "en", "zh" ]
+default_locale = "en"
+mode = "auto"
+fixed_locale = "en"
+persist = true
+switcher = true
+
+[i18n.labels]
+en = "English"
+zh = "中文"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Research & Teaching"
+type = "page"
+target = "experience"
+href = "/experience"
+
+[[navigation]]
+title = "Projects"
+type = "page"
+target = "projects"
+href = "/projects"
+
+[[navigation]]
+title = "Honors"
+type = "page"
+target = "honors"
+href = "/honors"
+
+[[navigation]]
+title = "Campus Life"
+type = "page"
+target = "campus"
+href = "/campus"
+

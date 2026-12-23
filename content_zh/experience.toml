@@ -1,0 +1,15 @@
+type = "card"
+title = "科研与教学"
+
+[[items]]
+title = "基于会话的推荐系统"
+date = "2026 年 9 月至今"
+subtitle = "香港科技大学本科生研究计划（UROP）"
+content = "我在 Raymond Chi-Wing Wong 教授指导下参与「数据库中的知识发现」项目。完成算法自学后，我开始研究如何利用用户在一次会话中的交互序列生成推荐。"
+
+[[items]]
+title = "Python 编程导论"
+date = "2026 年 9 月至今"
+subtitle = "本科生助教 · COMP 1023"
+content = "我在实验课上带同学做练习，解答有关 Python 和作业的问题，还和研究生助教一起设计了一次实验作业。"
+

@@ -1,0 +1,12 @@
+type = "about"
+title = "About"
+
+[profile]
+research_interests = [ "Session-based recommendation", "Knowledge discovery in databases", "Algorithms" ]
+
+[[sections]]
+id = "bio"
+type = "markdown"
+title = "About"
+source = "bio.md"
+

@@ -1,0 +1,23 @@
+type = "card"
+title = "荣誉"
+
+[[items]]
+title = "院长嘉许名单"
+date = "2025–26"
+subtitle = "香港科技大学"
+
+[[items]]
+title = "中国女子数学奥林匹克"
+date = "2023"
+subtitle = "金牌"
+
+[[items]]
+title = "全国数学奥林匹克竞赛"
+date = "2022 · 2023"
+subtitle = "二等奖"
+
+[[items]]
+title = "美国数学竞赛（AMC 12B）"
+date = "2022"
+subtitle = "荣誉榜 · 前 5%"
+

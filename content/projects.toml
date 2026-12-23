@@ -1,0 +1,10 @@
+type = "card"
+title = "Projects"
+
+[[items]]
+title = "Lexora Pixel Edition"
+date = "v3.0"
+subtitle = "Offline English proofreading for Apple silicon Macs"
+content = "Lexora checks English writing on your Mac without sending the text to a server. Each edit moves you through one of six pixel-art worlds. [Explore the code and try the app →](https://github.com/Dorothy1005-jpg/Lexora-Pixel-Edition)"
+tags = [ "C++17", "Qt 6.8", "BERT Tiny" ]
+

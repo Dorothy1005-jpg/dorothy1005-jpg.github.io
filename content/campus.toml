@@ -1,0 +1,27 @@
+type = "card"
+title = "Campus Life"
+
+[[items]]
+title = "Mathematics Students’ Club, HKUST"
+subtitle = "Academic Secretary"
+date = "Dec 2026 – present"
+content = "I organize the club’s digital library so members can find study materials, select mathematics resources for academic activities and help run events."
+
+[[items]]
+title = "HKUST Film Society"
+date = "Mar 2026 – present"
+subtitle = "External Secretary"
+content = "I work with more than five distributors to secure complimentary film tickets for a society of over 500 members. I also organized a social event for more than 40 participants, from budgeting to running the event on the day."
+
+[[items]]
+title = "Student Ambassador Program"
+date = "Dec 2025 – present"
+subtitle = "Mainland Group"
+content = "I led a team of over 30 student ambassadors, organizing campus tour shifts and preparing a shared tour script. I’ve also helped with HKUST’s student recruitment events in Guangzhou."
+
+[[items]]
+title = "Peer Mentoring"
+date = "Mar 2026 – present"
+subtitle = "MAGNET · MSSSUG"
+content = "I help incoming students get to know one another at orientation and answer their questions about coursework and campus life."
+

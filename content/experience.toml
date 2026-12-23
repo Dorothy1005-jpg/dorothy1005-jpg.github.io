@@ -1,0 +1,15 @@
+type = "card"
+title = "Research & Teaching"
+
+[[items]]
+title = "Session-Based Recommendation"
+date = "Sep 2026 – present"
+subtitle = "Undergraduate Research Opportunities Program · HKUST"
+content = "I work with Prof. Raymond Chi-Wing Wong on the *Knowledge Discovery over Database* project. After completing an independent study of algorithms, I began investigating how to make recommendations from a sequence of interactions within a single session."
+
+[[items]]
+title = "Introduction to Python Programming"
+date = "Sep 2026 – present"
+subtitle = "Undergraduate Teaching Assistant · COMP 1023"
+content = "I guide students through lab exercises and answer questions about Python and assignments. I also worked with a postgraduate teaching assistant to design a lab assignment."
+

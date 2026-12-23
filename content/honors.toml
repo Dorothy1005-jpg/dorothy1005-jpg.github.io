@@ -1,0 +1,23 @@
+type = "card"
+title = "Honors"
+
+[[items]]
+title = "Dean’s List"
+date = "2025–26"
+subtitle = "HKUST"
+
+[[items]]
+title = "China Girls’ Mathematical Olympiad"
+date = "2023"
+subtitle = "Gold Medal"
+
+[[items]]
+title = "National Mathematical Olympic Contest"
+date = "2022 · 2023"
+subtitle = "Second Prize"
+
+[[items]]
+title = "American Mathematics Competition (AMC 12B)"
+date = "2022"
+subtitle = "Honor Roll · Top 5%"
+
