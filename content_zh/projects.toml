@@ -2,6 +2,13 @@ type = "card"
 title = "项目"
 
 [[items]]
+title = "栖时 · Qishi"
+date = "2026"
+subtitle = "网页版个人自习室"
+content = "栖时把番茄钟、任务清单和个人歌单放在同一页。每项任务都能单独设置专注时长、休息时长和轮数。打开月历，就能回顾每天学了多久、完成了哪些任务。[进入自习室 →](https://qishi-study-desk-8246.tautpier16.chatgpt.site/) · [查看源码](https://github.com/Dorothy1005-jpg/Qishi-Study-Room)"
+tags = [ "JavaScript", "Cloudflare Workers", "R2" ]
+
+[[items]]
 title = "Lexora Pixel Edition"
 date = "v3.0"
 subtitle = "适用于 Apple 芯片 Mac 的离线英文校对工具"
